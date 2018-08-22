@@ -8,6 +8,7 @@ in several different ways, as can an area.
 
 ## Install
 [s2geo on npmjs.com](https://www.npmjs.com/package/s2geo)
+
 `npm install s2geo`
 
 ## Place Encodings
